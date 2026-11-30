@@ -228,5 +228,6 @@ export const afterWork = {
   photos: [
     { src: "/after-work-spartan.jpg", position: "57% 50%", width: 1179, height: 775, caption: "Spartan 10K Obstacle Course Race", tag: "Race day", alt: "Ritu Jha climbing over a beam obstacle at a Spartan 10K obstacle course race" },
     { src: "/after-work-rainier.jpg", position: "50% 50%", width: 1179, height: 1159, caption: "Hiking the Skyline Trail, Mt. Rainier", tag: "Trail day", alt: "Ritu Jha with arms outstretched on the Skyline Trail in front of Mt. Rainier" },
+    { src: "/after-work-snow.jpg", position: "50% 50%", width: 1179, height: 1450, caption: "Snowshoeing on a frozen lake in 100% snow", tag: "Snowy day", alt: "Ritu Jha snowshoeing on a frozen lake with arms outstretched in falling snow" },
   ],
 };

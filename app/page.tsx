@@ -216,10 +216,10 @@ export default function Home() {
       {/* AFTER WORK */}
       <section id="after-work" className="relative mx-auto max-w-6xl px-6 py-20">
         <SectionTitle title={afterWork.title} kicker="Outside of work" />
-        <div className="relative mx-auto grid max-w-[860px] grid-cols-1 justify-items-center gap-10 sm:grid-cols-2 sm:gap-8">
+        <div className="relative mx-auto grid max-w-[1180px] grid-cols-1 items-stretch justify-items-center gap-10 md:grid-cols-3 md:gap-6 lg:gap-8">
           <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-72 w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-electric/15 blur-[100px]" />
           {afterWork.photos.map((ph, i) => (
-            <PhotoCard key={ph.src} {...ph} tilt={i === 0 ? -2.5 : 2.5} delay={i * 0.12} />
+            <PhotoCard key={ph.src} {...ph} tilt={0} delay={i * 0.12} />
           ))}
         </div>
       </section>
