@@ -7,7 +7,7 @@ Personal website of **Ritu Jha**, Software Engineer 2 at Microsoft Azure AI, bui
 ## Highlights
 
 - Interactive neural-network hero that reacts to the cursor
-- Animated diagram of how an LLM request reaches a GPU
+- Animated "From request to GPU" diagram showing the systems I build
 - 3D tilt cards with cursor-following glow, magnetic buttons, count-up stats, scroll reveals and a scroll progress bar
 - Respects `prefers-reduced-motion`
 - Fully static export: fast, free to host, nothing server-side to attack

@@ -190,7 +190,7 @@ export const projects: { title: string; badge: string; body: string; tech: strin
 
 export const skills = [
   { group: "AI Infrastructure", items: ["LLM Inference", "Model Serving", "Multi-GPU Serving", "Multi-LoRA", "NVIDIA NIM", "GPU Capacity", "Inference Routing", "Shadow Traffic", "MLOps"] },
-  { group: "Generative AI", items: ["Agentic AI", "AI Agents", "Prompt Engineering", "LLM Evaluation", "MCP", "GitHub Copilot"] },
+  { group: "Generative AI", items: ["RAG", "LLM Evals", "Agentic AI", "AI Agents", "Prompt Engineering", "MCP", "GitHub Copilot"] },
   { group: "Machine Learning", items: ["PyTorch", "TensorFlow", "scikit-learn", "Pandas", "NumPy", "Deep Learning", "NLP", "Transfer Learning", "Fine-Tuning (LoRA)"] },
   { group: "Cloud & Distributed", items: ["Microsoft Azure", "Azure OpenAI", "Azure AI Foundry", "Azure ML", "Kubernetes", "Orleans", "Microservices", "Event-Driven Architecture", "System Design"] },
   { group: "Data", items: ["Spark", "Kafka", "Hadoop", "Azure Data Factory", "Cosmos DB", "MongoDB", "MySQL", "Prometheus", "Grafana", "Kusto"] },

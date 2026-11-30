@@ -39,7 +39,7 @@ export default function Home() {
                 {[
                   ["Building", "LLM inference control planes at Microsoft Azure AI"],
                   ["Focus", "GPU capacity, model serving, safe global rollout"],
-                  ["Learning", "Agentic AI, RAG and LLM inference performance"],
+                  ["Learning", "Agentic AI and LLM inference performance"],
                 ].map(([k, v]) => (
                   <li key={k} className="flex gap-4">
                     <span className="w-24 shrink-0 font-mono text-xs uppercase tracking-wider text-mist/70 pt-1">{k}</span>
@@ -54,7 +54,7 @@ export default function Home() {
 
       {/* PIPELINE */}
       <section id="work" className="relative mx-auto max-w-6xl px-6 py-20">
-        <SectionTitle index="02" title="How an LLM request reaches a GPU" kicker="Where my work fits" />
+        <SectionTitle index="02" title="From request to GPU: the systems I build" kicker="My work, end to end" />
         <Reveal><Pipeline /></Reveal>
       </section>
 
