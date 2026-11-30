@@ -222,3 +222,9 @@ export const awards = [
   "CSIR Program for Youth on Leadership in Science (CPYLS)",
   "Best Athlete (Girls) and Legendary Player (Athletics), Twaran",
 ];
+
+export const afterWork = {
+  title: "Where you'll find me after work",
+  photo: "/after-work.jpg",
+  caption: "Spartan 10K Obstacle Course Race",
+};

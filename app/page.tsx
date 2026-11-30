@@ -7,7 +7,7 @@ import Magnetic from "@/components/Magnetic";
 import { Reveal, SectionTitle } from "@/components/Reveal";
 import {
   profile, about, featured, experience, earlier, projects, skills,
-  education, certifications, publication, awards,
+  education, certifications, publication, awards, afterWork,
 } from "@/lib/data";
 
 function Tag({ children }: { children: React.ReactNode }) {
@@ -210,6 +210,33 @@ export default function Home() {
             </div>
           </Reveal>
         </div>
+      </section>
+
+      {/* AFTER WORK */}
+      <section id="after-work" className="relative mx-auto max-w-6xl px-6 py-20">
+        <SectionTitle title={afterWork.title} kicker="Outside of work" />
+        <Reveal>
+          <div className="mx-auto max-w-3xl">
+            <TiltCard className="overflow-hidden p-2">
+              <figure className="group relative overflow-hidden rounded-xl">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={afterWork.photo}
+                  alt={`Ritu Jha at a ${afterWork.caption}`}
+                  className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  loading="lazy"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" />
+                <figcaption className="absolute bottom-4 left-4 right-4 flex items-center gap-3">
+                  <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-snow">
+                    <span className="h-2 w-2 rounded-full bg-amber shadow-[0_0_10px_#f6b56b]" />
+                    {afterWork.caption}
+                  </span>
+                </figcaption>
+              </figure>
+            </TiltCard>
+          </div>
+        </Reveal>
       </section>
 
       {/* CONTACT */}
