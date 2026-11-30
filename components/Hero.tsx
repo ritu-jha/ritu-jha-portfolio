@@ -39,7 +39,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
-            {profile.role} @ {profile.company} · open to senior roles
+            {profile.role} at Microsoft · Azure AI · open to senior roles
           </motion.div>
 
           <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl" style={{ perspective: 800 }}>
@@ -57,7 +57,8 @@ export default function Hero() {
           </h1>
 
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1, duration: 0.8 }} className="mt-6 max-w-xl text-lg text-mist">
-            Hi, I&apos;m <span className="font-semibold text-snow">{profile.name}</span>. 7+ years at Microsoft and LinkedIn building{" "}
+            Hi, I&apos;m <span className="font-semibold text-snow">{profile.name}</span>,{" "}
+            <span className="font-semibold text-snow">{profile.role} at Microsoft</span>. 7+ years at Microsoft and LinkedIn building{" "}
             <Typewriter words={profile.rotating} />
           </motion.p>
 
