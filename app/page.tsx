@@ -179,8 +179,8 @@ export default function Home() {
       </section>
 
       {/* EDUCATION / CERTS / AWARDS */}
-      <section className="relative mx-auto max-w-6xl px-6 py-20">
-        <SectionTitle index="07" title="Education & recognition" kicker="Credentials" />
+      <section id="education" className="relative mx-auto max-w-6xl px-6 py-20">
+        <SectionTitle index="07" title="Education & Awards" kicker="Credentials" />
         <div className="grid gap-6 lg:grid-cols-3">
           <Reveal>
             <div className="glass h-full rounded-2xl p-6">

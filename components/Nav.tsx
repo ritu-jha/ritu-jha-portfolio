@@ -9,6 +9,8 @@ const links = [
   { label: "Experience", id: "experience" },
   { label: "Projects", id: "projects" },
   { label: "Skills", id: "skills" },
+  { label: "Education & Awards", id: "education" },
+  { label: "Outside Work", id: "after-work" },
   { label: "Contact", id: "contact" },
 ];
 
@@ -49,7 +51,7 @@ export default function Nav() {
 
         <ul
           onMouseLeave={() => setHovered(null)}
-          className={`hidden items-center gap-1 rounded-full border px-1.5 py-1.5 backdrop-blur-xl transition-all duration-500 md:flex ${
+          className={`hidden items-center gap-0.5 rounded-full border px-1.5 py-1.5 backdrop-blur-xl transition-all duration-500 lg:flex ${
             scrolled ? "border-line/80 bg-ink/70 shadow-[0_8px_30px_-12px_rgba(77,124,255,0.45)]" : "border-line/40 bg-panel/30"
           }`}
         >
@@ -60,7 +62,7 @@ export default function Nav() {
                 <a
                   href={`#${l.id}`}
                   onMouseEnter={() => setHovered(l.id)}
-                  className={`relative z-10 block rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 ${
+                  className={`relative z-10 block whitespace-nowrap rounded-full px-3.5 py-2 text-sm font-medium transition-colors duration-200 ${
                     isActive || hovered === l.id ? "text-snow" : "text-mist"
                   }`}
                 >
@@ -89,7 +91,7 @@ export default function Nav() {
           href={profile.resume}
           target="_blank"
           rel="noopener noreferrer"
-          className="group hidden rounded-full bg-gradient-to-r from-cyan via-electric to-purple-400 p-px transition-shadow duration-300 hover:shadow-[0_0_24px_-4px_rgba(94,231,255,0.7)] md:block"
+          className="group hidden rounded-full bg-gradient-to-r from-cyan via-electric to-purple-400 p-px transition-shadow duration-300 hover:shadow-[0_0_24px_-4px_rgba(94,231,255,0.7)] lg:block"
         >
           <span className="block rounded-full bg-ink px-5 py-2 text-sm font-medium text-snow transition-colors duration-300 group-hover:bg-ink/70">
             Resume ↗
@@ -98,7 +100,7 @@ export default function Nav() {
 
         <button
           onClick={() => setOpen(!open)}
-          className="glass rounded-full px-4 py-2 text-sm text-snow md:hidden"
+          className="glass rounded-full px-4 py-2 text-sm text-snow lg:hidden"
           aria-expanded={open}
           aria-label="Menu"
         >
@@ -110,7 +112,7 @@ export default function Nav() {
         {open && (
           <motion.ul
             initial={{ opacity: 0, y: -8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }}
-            className="glass mx-4 flex flex-col gap-1 rounded-2xl p-3 md:hidden"
+            className="glass mx-4 flex flex-col gap-1 rounded-2xl p-3 lg:hidden"
           >
             {links.map((l) => (
               <li key={l.id}>
