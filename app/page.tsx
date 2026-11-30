@@ -39,7 +39,6 @@ export default function Home() {
                   ["Building", "LLM inference control planes at Microsoft Azure AI"],
                   ["Focus", "GPU capacity, model serving, safe global rollout"],
                   ["Learning", "Agentic AI, RAG and LLM inference performance"],
-                  ["Looking for", "Senior SWE roles in AI infrastructure"],
                 ].map(([k, v]) => (
                   <li key={k} className="flex gap-4">
                     <span className="w-24 shrink-0 font-mono text-xs uppercase tracking-wider text-mist/70 pt-1">{k}</span>
@@ -217,12 +216,12 @@ export default function Home() {
       <section id="contact" className="relative mx-auto max-w-4xl px-6 py-32 text-center">
         <div className="absolute left-1/2 top-1/2 -z-10 h-80 w-80 -translate-x-1/2 -translate-y-1/2 animate-drift rounded-full bg-electric/25 blur-[120px]" />
         <Reveal>
-          <div className="font-mono text-sm text-cyan">08 · what&apos;s next</div>
+          <div className="font-mono text-sm text-cyan">08 · say hello</div>
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight md:text-6xl">
             Let&apos;s build something <span className="text-gradient">that scales.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-lg text-mist">
-            I&apos;m open to senior software engineering roles in AI infrastructure, LLM inference and distributed systems. My inbox is always open.
+            Always happy to talk about LLM inference, GPU efficiency and AI platform engineering. My inbox is always open.
           </p>
         </Reveal>
         <Reveal delay={0.15} className="mt-10 flex flex-wrap justify-center gap-4">

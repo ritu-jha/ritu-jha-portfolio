@@ -39,7 +39,7 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
             </span>
-            {profile.role} at Microsoft · Azure AI · open to senior roles
+            {profile.role} at Microsoft · Azure AI
           </motion.div>
 
           <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl" style={{ perspective: 800 }}>
