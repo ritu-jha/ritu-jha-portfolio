@@ -4,6 +4,7 @@ import Pipeline from "@/components/Pipeline";
 import TiltCard from "@/components/TiltCard";
 import Marquee from "@/components/Marquee";
 import Magnetic from "@/components/Magnetic";
+import PhotoCard from "@/components/PhotoCard";
 import { Reveal, SectionTitle } from "@/components/Reveal";
 import {
   profile, about, featured, experience, earlier, projects, skills,
@@ -215,28 +216,12 @@ export default function Home() {
       {/* AFTER WORK */}
       <section id="after-work" className="relative mx-auto max-w-6xl px-6 py-20">
         <SectionTitle title={afterWork.title} kicker="Outside of work" />
-        <Reveal>
-          <div className="mx-auto max-w-3xl">
-            <TiltCard className="overflow-hidden p-2">
-              <figure className="group relative overflow-hidden rounded-xl">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={afterWork.photo}
-                  alt={`Ritu Jha at a ${afterWork.caption}`}
-                  className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.04]"
-                  loading="lazy"
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" />
-                <figcaption className="absolute bottom-4 left-4 right-4 flex items-center gap-3">
-                  <span className="glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-snow">
-                    <span className="h-2 w-2 rounded-full bg-amber shadow-[0_0_10px_#f6b56b]" />
-                    {afterWork.caption}
-                  </span>
-                </figcaption>
-              </figure>
-            </TiltCard>
-          </div>
-        </Reveal>
+        <div className="relative mx-auto grid max-w-[860px] grid-cols-1 justify-items-center gap-10 sm:grid-cols-2 sm:gap-8">
+          <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-72 w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-electric/15 blur-[100px]" />
+          {afterWork.photos.map((ph, i) => (
+            <PhotoCard key={ph.src} {...ph} tilt={i === 0 ? -2.5 : 2.5} delay={i * 0.12} />
+          ))}
+        </div>
       </section>
 
       {/* CONTACT */}
