@@ -1,8 +1,8 @@
 # Ritu Jha · Portfolio
 
-Personal website of **Ritu Jha**, Software Engineer at Microsoft Azure AI, building the infrastructure that runs AI at scale: LLM inference, GPU capacity and distributed control planes.
+Personal website of **Ritu Jha**, Software Engineer 2 at Microsoft Azure AI, building the infrastructure that runs AI at scale: LLM inference, GPU capacity and distributed control planes.
 
-**Live site:** https://ritu-jha.vercel.app (update this link after the first deploy)
+**Live site:** https://ritu-jha.vercel.app
 
 ## Highlights
 

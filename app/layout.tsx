@@ -5,20 +5,20 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://ritu-jha.vercel.app
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Ritu Jha | Software Engineer, AI Infrastructure",
+  title: "Ritu Jha | Software Engineer 2 at Microsoft, AI Infrastructure",
   description:
-    "Ritu Jha builds the infrastructure that runs AI at scale: LLM inference, GPU capacity and distributed control planes at Microsoft Azure AI. Previously LinkedIn.",
+    "Ritu Jha, Software Engineer 2 at Microsoft, builds the infrastructure that runs AI at scale: LLM inference, GPU capacity and distributed control planes at Microsoft Azure AI. Previously LinkedIn.",
   keywords: ["Ritu Jha", "Software Engineer", "AI Infrastructure", "LLM Inference", "Model Serving", "Microsoft Azure AI", "Distributed Systems"],
   authors: [{ name: "Ritu Jha" }],
   openGraph: {
-    title: "Ritu Jha | Software Engineer, AI Infrastructure",
+    title: "Ritu Jha | Software Engineer 2 at Microsoft, AI Infrastructure",
     description: "Building the infrastructure that runs AI at scale. LLM inference, GPU capacity and distributed systems at Microsoft Azure AI.",
     url: siteUrl,
     siteName: "Ritu Jha",
     images: [{ url: "/ritu.jpg", width: 800, height: 800, alt: "Ritu Jha" }],
     type: "website",
   },
-  twitter: { card: "summary", title: "Ritu Jha | AI Infrastructure Engineer", images: ["/ritu.jpg"] },
+  twitter: { card: "summary", title: "Ritu Jha | Software Engineer 2 at Microsoft", images: ["/ritu.jpg"] },
   robots: { index: true, follow: true },
 };
 

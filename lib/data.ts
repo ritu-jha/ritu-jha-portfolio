@@ -2,7 +2,7 @@
 
 export const profile = {
   name: "Ritu Jha",
-  role: "Software Engineer",
+  role: "Software Engineer 2",
   company: "Microsoft Azure AI",
   location: "Seattle, WA",
   email: "ritujha1495@gmail.com",
@@ -105,7 +105,7 @@ export type Role = {
 export const experience: Role[] = [
   {
     company: "Microsoft",
-    title: "Software Engineer II",
+    title: "Software Engineer 2",
     team: "Azure AI, Azure OpenAI Inference Control Plane",
     dates: "Aug 2025 - Present",
     location: "Redmond, WA",
@@ -125,7 +125,7 @@ export const experience: Role[] = [
     points: [
       "Delivered the NVIDIA NIM integration on Azure AI Foundry for its NVIDIA GTC 2025 launch.",
       "Led shadow (mirrored) traffic; scaled multi-LoRA serving 10x; built the Inference Pools control plane.",
-      "Feature owner for Workspace Managed VNet; secured pipelines with federated credentials. Promoted to SWE II.",
+      "Feature owner for Workspace Managed VNet; secured pipelines with federated credentials. Promoted to Software Engineer 2.",
     ],
   },
   {
