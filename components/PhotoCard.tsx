@@ -21,7 +21,7 @@ export default function PhotoCard({ src, alt, caption, tag, tilt, delay = 0, pos
           width={width}
           height={height}
           style={{ objectPosition: position }}
-          loading="lazy"
+          loading="eager" decoding="async"
           className="aspect-[4/5] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
         <span className="glass absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-medium text-snow">{tag}</span>

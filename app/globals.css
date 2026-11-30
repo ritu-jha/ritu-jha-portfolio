@@ -53,3 +53,6 @@ body {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* keep section headings clear of the fixed nav when jumping via links */
+section[id] { scroll-margin-top: 88px; }
