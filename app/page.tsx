@@ -24,7 +24,7 @@ export default function Home() {
 
       {/* ABOUT */}
       <section id="about" className="relative mx-auto max-w-6xl px-6 py-28">
-        <SectionTitle index="01" title="About me" kicker="the short version" />
+        <SectionTitle index="01" title="About me" kicker="The short version" />
         <div className="grid gap-12 md:grid-cols-[1.4fr_1fr]">
           <div className="space-y-5 text-lg leading-relaxed text-mist">
             {about.map((p, i) => (
@@ -53,7 +53,7 @@ export default function Home() {
 
       {/* PIPELINE */}
       <section id="work" className="relative mx-auto max-w-6xl px-6 py-20">
-        <SectionTitle index="02" title="How an LLM request reaches a GPU" kicker="and where my work fits" />
+        <SectionTitle index="02" title="How an LLM request reaches a GPU" kicker="Where my work fits" />
         <Reveal><Pipeline /></Reveal>
       </section>
 
@@ -158,7 +158,7 @@ export default function Home() {
       {/* SKILLS */}
       <section id="skills" className="relative py-20">
         <div className="mx-auto max-w-6xl px-6">
-          <SectionTitle index="06" title="Skills" kicker="tools I reach for" />
+          <SectionTitle index="06" title="Skills" kicker="Tools I reach for" />
         </div>
         <Marquee items={marqueeItems} />
         <div className="mx-auto mt-10 grid max-w-6xl gap-6 px-6 md:grid-cols-2 lg:grid-cols-3">
@@ -179,7 +179,7 @@ export default function Home() {
 
       {/* EDUCATION / CERTS / AWARDS */}
       <section className="relative mx-auto max-w-6xl px-6 py-20">
-        <SectionTitle index="07" title="Education & recognition" />
+        <SectionTitle index="07" title="Education & recognition" kicker="Credentials" />
         <div className="grid gap-6 lg:grid-cols-3">
           <Reveal>
             <div className="glass h-full rounded-2xl p-6">
@@ -216,7 +216,7 @@ export default function Home() {
       <section id="contact" className="relative mx-auto max-w-4xl px-6 py-32 text-center">
         <div className="absolute left-1/2 top-1/2 -z-10 h-80 w-80 -translate-x-1/2 -translate-y-1/2 animate-drift rounded-full bg-electric/25 blur-[120px]" />
         <Reveal>
-          <div className="font-mono text-sm text-cyan">08 · say hello</div>
+          <div className="text-sm font-medium text-cyan">Say hello</div>
           <h2 className="mt-4 font-display text-4xl font-bold tracking-tight md:text-6xl">
             Let&apos;s build something <span className="text-gradient">that scales.</span>
           </h2>
